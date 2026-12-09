@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,"Hoàn thành lab Day 16 cùng nhóm, biết chọn nguồn thu theo yêu cầu và theo lỗi model","Đọc lại một dataset công khai về cabin, ghi giấy phép và độ phủ của nó"
+Synthetic & domain gap,Day 17–18,2,"Hoàn thành lab Day 17–18, hiểu synthetic giúp ca hiếm nhưng không thay được dữ liệu thật ở tập test",Tự giải thích vì sao ảnh synthetic trong test là lỗi bằng một ví dụ cụ thể
+Pipeline & active learning,Day 19,2,"Hoàn thành lab Day 19, nắm các bước pipeline và ý tưởng chọn mẫu khó để gán trước",Vẽ lại sơ đồ pipeline từ thu đến QC cho dữ liệu cabin
+Road elements & SVM,Day 20,2,Hoàn thành lab Day 20 cùng nhóm,"Ôn lại cách dùng đặc trưng và SVM, chạy lại notebook một lần không xem lời giải"
+Gán nhãn DMS & OMS,Day 21–22,2,"Gán c2 Day 21 (không lỗi video) và OMS wa06–wa10 + pose wa08, wa09, wa13, wa20 Day 22, sửa pose wa08 theo review","Đặt lại pose 1 ảnh khó và so với lượt độc lập để giảm lệch vai, hông"
+"Cabin: thu, đồng ý, script QC",Day 23,2,"Phụ trách qc_diem.py (Bài 3, pose), xác nhận cờ đảo trái/phải và nhảy điểm (I-023, I-037); code viết có hỗ trợ AI",Tự viết lại hàm kiểm đảo trái/phải pose không dùng AI và chạy lại lô luyện

@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,"Hoàn thành lab Day 16 cùng nhóm, biết chọn nguồn thu theo yêu cầu và theo lỗi model","Đọc lại một dataset công khai về cabin, ghi giấy phép và độ phủ của nó"
+Synthetic & domain gap,Day 17–18,2,"Hoàn thành lab Day 17–18, hiểu synthetic giúp ca hiếm nhưng không thay được dữ liệu thật ở tập test",Tự giải thích vì sao ảnh synthetic trong test là lỗi bằng một ví dụ cụ thể
+Pipeline & active learning,Day 19,2,"Hoàn thành lab Day 19, nắm các bước pipeline và ý tưởng chọn mẫu khó để gán trước",Vẽ lại sơ đồ pipeline từ thu đến QC cho dữ liệu cabin
+Road elements & SVM,Day 20,2,Hoàn thành lab Day 20 cùng nhóm,"Ôn lại cách dùng đặc trưng và SVM, chạy lại notebook một lần không xem lời giải"
+Gán nhãn DMS & OMS,Day 21–22,2,"Gán OMS wa01–wa05 Day 22 và sửa box ghế nôi wa05 sau review; gán độc lập c1 Day 21, đồng thuận event F1 = 1,0",Tự gán lại 2 ảnh calibration Day 22 không xem hướng dẫn rồi so với guideline
+"Cabin: thu, đồng ý, script QC",Day 23,2,"Tích hợp kiem_cabin.py, xác nhận 10 cờ OMS mức cao, phát hiện trẻ thiếu nhãn ở ảnh 36 (I-011); code viết có hỗ trợ AI",Tự viết lại hàm kiểm mặt nạ trùng trong qc_oms.py không dùng AI và chạy lại lô luyện
